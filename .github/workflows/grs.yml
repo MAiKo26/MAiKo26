@@ -19,7 +19,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&langs_count=10&hide=html&layout=compact&theme=transparent&hide_border=true&show=contributions
+          options: username=${{ github.repository_owner }}&langs_count=10&hide=html,css,mdx,tex&layout=compact&theme=transparent&hide_border=true&show=contributions
           path: profile/stats.svg
           token: ${{ secrets.READ_ME_STATS_TOKEN }}
 
